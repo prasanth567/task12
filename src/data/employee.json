@@ -1,0 +1,22 @@
+{
+  "employees": [
+    {
+      "id": 1,
+      "name": "John Doe",
+      "position": "Frontend Developer",
+      "photo": "https://tse1.mm.bing.net/th/id/OIP.EvZFZVUuEEO5dvVz6O7QKQHaE8?pid=Api&P=0&h=180"
+    },
+    {
+      "id": 2,
+      "name": "Harsha khaitan",
+      "position": "Backend Developer",
+      "photo": "https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?cs=srgb&dl=pexels-danxavier-1239291.jpg&fm=jpg"
+    },
+    {
+      "id": 3,
+      "name": "Disha Pardeshi",
+      "position": "Fullstack Developer",
+      "photo": "https://thumbor.forbes.com/thumbor/fit-in/900x510/https://www.forbes.com/advisor/wp-content/uploads/2022/06/software_engineer.jpeg.jpg"
+    }
+  ]
+}
